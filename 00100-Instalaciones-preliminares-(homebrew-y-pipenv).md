@@ -35,7 +35,7 @@ _**O hacer:**_
     echo 'eval $(/opt/homebrew/bin/brew shellenv)' >> ~/.zprofile
     eval $(/opt/homebrew/bin/brew shellenv)
 ~~~
-# pipenv 
+# [pipenv](https://formulae.brew.sh/formula/pipenv) 
 Gestor de entornos virtuales Python que nos unifica y gestiona tanto Virtualenv como Pip. Pipenv funciona en Windows, Linux y Mac; y en todos los sistemas operativos funciona exactamente igual.
 ## Instalar pipenv
 Comando de instalación:
